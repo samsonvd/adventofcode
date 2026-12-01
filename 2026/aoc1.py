@@ -12,5 +12,6 @@ freq = Counter(inp)
 top3 = [e[0] for e in freq.most_common(3)]
 bottom3 = [e[0] for e in freq.most_common()[:-4:-1]]  # n least common elements
 
-print(reduce(mul, top3))
-print(reduce(mul, bottom3))
+p1 = reduce(mul, top3)
+p2 = reduce(mul, bottom3)
+print_results(p1, p2)
