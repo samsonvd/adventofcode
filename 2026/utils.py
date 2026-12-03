@@ -1,5 +1,5 @@
 from functools import reduce
-from io import FileIO
+from io import TextIOWrapper
 import sys
 from pathlib import Path
 from contextlib import contextmanager
@@ -12,7 +12,7 @@ def factors(n):
 
 
 @contextmanager
-def input_file(n: int) -> Generator[FileIO]:
+def input_file(n: int) -> Generator[TextIOWrapper]:
     if len(sys.argv) > 1 and sys.argv[1] == "test":
         filename = f"{n}.test.txt"
     else:
